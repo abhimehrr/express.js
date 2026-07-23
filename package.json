@@ -1,0 +1,38 @@
+{
+  "name": "express.js_api",
+  "version": "1.0.0",
+  "description": "Express.js sample API",
+  "type": "module",
+  "main": "server.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "node --watch --watch-path=.env --watch-path=src --import tsx src/server.ts"
+  },
+  "keywords": [
+    "express",
+    "api",
+    "node.js",
+    "typescript",
+    "mongodb",
+    "mongoose",
+    "Abhishek"
+  ],
+  "author": "Abhishek",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.1.1",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  },
+  "allowScripts": {
+    "esbuild": true
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}

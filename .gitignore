@@ -1,0 +1,49 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# CloudKitchenSotre.ts
+
+node_modules
+dist
+dist-ssr
+*.local
+public/assets
+
+# Temp Directory to keep
+# /temp/input/*
+# /temp/output/*
+
+# /temp/input/.gitkeep
+# /temp/output/.gitkeep
+
+# Temp Files
+_out
+temp/*.txt
+temp-output
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+.env
+# package-lock.json
+pnpm-lock.yaml
+
+migration/mars-dev
+migration/mars
+migration/ai-clinic
+
+local
